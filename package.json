@@ -1,0 +1,27 @@
+{
+  "name": "doobots-typescript-example",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
+    "local": "tsc && cpx \"input.json\" dist && doobots-run"
+  },
+  "dependencies": {
+    "doobots": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^24.3.1",
+    "cpx2": "^8.0.0",
+    "cross-env": "^10.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.1",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [],
+  "author": "Dootax",
+  "license": "MIT",
+  "description": "Exemplo de script TypeScript para ser executado no DooBots"
+}
