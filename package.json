@@ -9,7 +9,7 @@
     "local": "tsc && cpx \"input.json\" dist && doobots-run"
   },
   "dependencies": {
-    "doobots": "^0.1.0"
+    "doobots": "^1.0.0"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
