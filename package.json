@@ -10,7 +10,7 @@
     "package": "tsc && doobots-package"
   },
   "dependencies": {
-    "doobots": "^1.0.3"
+    "doobots": "^1.0.4"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
